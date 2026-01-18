@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>A tua melhor versão</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* FUNDO PRETO + AZUL EM MOVIMENTO */
+        .background {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(
+                270deg,
+                #000000,
+                #001a33,
+                #000000,
+                #003366
+            );
+            background-size: 600% 600%;
+            animation: mover 5s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes mover {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* CONTAINER MOBILE */
+        .container {
+            max-width: 420px;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #00bfff;
+        }
+
+        .subtitulo {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .imagem-produto img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 18px rgba(0,191,255,0.5);
+        }
+
+        .info h2 {
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            color: #00ffcc;
+        }
+
+        .info p {
+            font-size: 1rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .preco {
+            font-size: 2.2rem;
+            color: #00ff66;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        /* BOTÃO GRANDE PARA CELULAR */
+        .btn-comprar {
+            display: block;
+            width: 100%;
+            background: #00c853;
+            color: #000;
+            padding: 18px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-comprar:hover {
+            background: #00e676;
+            transform: scale(1.03);
+        }
+
+        /* DESKTOP (OPCIONAL) */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 900px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+        <h1>A tua melhor versão</h1>
+        <p class="subtitulo">
+            60 Livros em PDF para mudar a tua vida ainda esse ano
+        </p>
+
+        <div class="imagem-produto">
+            <img src="https://i.postimg.cc/5YVqWJf3/image.png" alt="Livros em PDF">
+        </div>
+
+        <div class="info">
+            <h2>O que vais receber</h2>
+            <p>
+                📘 60 livros digitais de desenvolvimento pessoal, mentalidade,
+                sucesso e crescimento financeiro.
+            </p>
+
+            <div class="preco">99 MT</div>
+
+            <a class="btn-comprar"
+               href="https://wa.me/258834456320?text=Tenho%20interesse%20nos%2060%20livros"
+               target="_blank">
+                Comprar
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
